@@ -9,8 +9,8 @@
 
 Ghi **trước** khi chạy `scripts/pp_sweep.py`, rồi commit và push ngay (lịch sử commit là bằng chứng thời điểm viết). Không sửa phần này sau khi có kết quả.
 
-- Tham số tôi nghĩ giảm công sửa nhiều nhất: ...
-- Vì sao (nhìn ảnh BEV tập A: box thừa nhiều hay box sót nhiều?): 
+- Tham số tôi nghĩ giảm công sửa nhiều nhất: tăng `score_thr` (cấu hình gốc là 0.1).
+- Vì sao (nhìn ảnh BEV tập A: box thừa nhiều hay box sót nhiều?): tập A thừa nhiều box. Với cấu hình gốc, model ra 96 box trên 3 frame và tôi phải xóa 66 box; chỉ phải thêm 5 box và sửa 9 box (chi phí 29.3).
 
 ## 2. Tập A: sửa tay và tune
 
